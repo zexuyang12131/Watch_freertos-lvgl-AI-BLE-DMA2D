@@ -1,0 +1,40 @@
+watch/lv_draw_sw_dither.o: \
+  ..\LVGL\GUI\lvgl\src\draw\sw\lv_draw_sw_dither.c \
+  ..\LVGL\GUI\lvgl\src\draw\sw\lv_draw_sw_dither.h \
+  ..\LVGL\GUI\lvgl\src\draw\sw\..\..\core\lv_obj_pos.h \
+  ..\LVGL\GUI\lvgl\src\draw\sw\..\..\core\..\misc\lv_area.h \
+  ..\LVGL\GUI\lvgl\src\draw\sw\..\..\core\..\misc\..\lv_conf_internal.h \
+  D:\keil\ARM\ARMCLANG\include\stdint.h \
+  ..\LVGL\GUI\lvgl\src\draw\sw\..\..\core\..\misc\..\lv_conf_kconfig.h \
+  ..\LVGL\GUI\lvgl\lv_conf.h \
+  ..\Middlewares\Third_Party\FreeRTOS\Source\include\FreeRTOS.h \
+  D:\keil\ARM\ARMCLANG\include\stddef.h ..\Core\Inc\FreeRTOSConfig.h \
+  ..\Middlewares\Third_Party\FreeRTOS\Source\include\projdefs.h \
+  ..\Middlewares\Third_Party\FreeRTOS\Source\include\portable.h \
+  ..\Middlewares\Third_Party\FreeRTOS\Source\include\deprecated_definitions.h \
+  ..\Middlewares\Third_Party\FreeRTOS\Source\portable\GCC\ARM_CM33_NTZ\non_secure\portmacro.h \
+  ..\Middlewares\Third_Party\FreeRTOS\Source\portable\GCC\ARM_CM33_NTZ\non_secure\portmacrocommon.h \
+  ..\Middlewares\Third_Party\FreeRTOS\Source\include\mpu_wrappers.h \
+  D:\keil\ARM\ARMCLANG\include\stdbool.h \
+  ..\LVGL\GUI\lvgl\src\draw\sw\lv_draw_sw_gradient.h \
+  ..\LVGL\GUI\lvgl\src\draw\sw\..\..\misc\lv_color.h \
+  ..\LVGL\GUI\lvgl\src\draw\sw\..\..\misc\..\lv_conf_internal.h \
+  ..\LVGL\GUI\lvgl\src\draw\sw\..\..\misc\lv_assert.h \
+  ..\LVGL\GUI\lvgl\src\draw\sw\..\..\misc\lv_log.h \
+  ..\LVGL\GUI\lvgl\src\draw\sw\..\..\misc\lv_types.h \
+  ..\LVGL\GUI\lvgl\src\draw\sw\..\..\misc\lv_mem.h \
+  D:\keil\ARM\ARMCLANG\include\string.h \
+  ..\LVGL\GUI\lvgl\src\draw\sw\..\..\misc\lv_math.h \
+  ..\LVGL\GUI\lvgl\src\draw\sw\..\..\misc\lv_style.h \
+  ..\LVGL\GUI\lvgl\src\draw\sw\..\..\misc\..\font\lv_font.h \
+  ..\LVGL\GUI\lvgl\src\draw\sw\..\..\misc\..\font\..\lv_conf_internal.h \
+  ..\LVGL\GUI\lvgl\src\draw\sw\..\..\misc\..\font\lv_symbol_def.h \
+  ..\LVGL\GUI\lvgl\src\draw\sw\..\..\misc\..\font\..\misc\lv_area.h \
+  ..\LVGL\GUI\lvgl\src\draw\sw\..\..\misc\lv_area.h \
+  ..\LVGL\GUI\lvgl\src\draw\sw\..\..\misc\lv_anim.h \
+  ..\LVGL\GUI\lvgl\src\draw\sw\..\..\misc\lv_txt.h \
+  D:\keil\ARM\ARMCLANG\include\stdarg.h \
+  ..\LVGL\GUI\lvgl\src\draw\sw\..\..\misc\lv_printf.h \
+  D:\keil\ARM\ARMCLANG\include\inttypes.h \
+  ..\LVGL\GUI\lvgl\src\draw\sw\..\..\misc\lv_bidi.h \
+  ..\LVGL\GUI\lvgl\src\draw\sw\..\..\misc\lv_style_gen.h
